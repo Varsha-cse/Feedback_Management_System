@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Feedback Management System</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<main class="panel">
+
+    <h1>Welcome Back</h1>
+    <p>Feedback Management System</p>
+
+    <p th:if="${error}" th:text="${error}" style="color:red;"></p>
+
+    <p th:if="${param.registered}" style="color:green;">
+        Registration successful! Please login.
+    </p>
+
+    <form action="/auth-login" method="post">
+
+        <label>Email</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+               placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p>Don't have an account?
+        <a href="/register">Create Account</a>
+    </p>
+
+</main>
+
+</body>
+</html>

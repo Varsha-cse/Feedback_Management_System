@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Register - Feedback System</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<main class="panel">
+
+    <h1>Create Account</h1>
+    <p>Feedback Management System</p>
+
+    <p th:if="${error}" th:text="${error}" style="color:red;"></p>
+
+    <form action="/register" method="post">
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+               placeholder="Create password" minlength="8" required>
+
+        <label>Register As</label>
+        <select name="role" required>
+            <option value="">Select Role</option>
+            <option value="STUDENT">Student</option>
+            <option value="FACULTY">Faculty</option>
+        </select>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p>Already have an account?
+        <a href="/login">Login here</a>
+    </p>
+
+</main>
+
+</body>
+</html>
