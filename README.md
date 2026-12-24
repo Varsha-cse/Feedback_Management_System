@@ -1,25 +1,87 @@
-# Feedback Management System
+IFET Feedback Management System
 
-Starter college project using Java 17, Spring Boot, Thymeleaf, and MySQL.
+A web-based Feedback Management System developed for IFET College of Engineering using Java, Spring Boot, Thymeleaf, and MySQL.
 
-## Requirements
+Project Overview
+
+The system provides a centralized platform for students to submit feedback and enables faculty and administrators to manage and analyze feedback efficiently.
+
+Technologies Used
+
+- Java 17
+- Spring Boot 3.4.1
+- Thymeleaf
+- HTML, CSS, JavaScript
+- MySQL
+- Spring Data JPA
+- Flyway Database Migration
+- Chart.js
+- Python FastAPI (AI analysis service)
+- Docker
+- GitHub
+- Render Cloud Hosting
+- Railway MySQL Hosting
+
+Main Features
+
+Student Module
+
+- Student login
+- Submit feedback
+- View feedback history
+
+Faculty Module
+
+- Faculty login
+- View feedback information
+
+Admin Module
+
+- Admin dashboard
+- Manage users and courses
+- View feedback records
+- Analytics dashboard
+- Graphical feedback reports
+
+AI Features
+
+- Sentiment analysis
+- Feedback categorization
+- Emotion analysis
+
+Database
+
+MySQL is used to store application data.
+
+Database hosting: Railway
+
+Deployment
+
+- Source code: GitHub
+- Application hosting: Render
+- Database hosting: Railway
+
+Local Setup Requirements
+
 - JDK 17
 - IntelliJ IDEA
-- MySQL Server
-- Internet connection for Maven to download dependencies
+- MySQL
+- Maven
+- Git
 
-## Database
-Create a MySQL database named `feedback_db`, or keep `createDatabaseIfNotExist=true` in the JDBC URL.
-Default local settings are in `src/main/resources/application.properties`:
-- username: root
-- password: root
+Run Locally
 
-Change these to match your MySQL installation.
+1. Clone this repository.
+2. Open the project in IntelliJ IDEA.
+3. Configure database connection settings.
+4. Set the required environment variables.
+5. Run "FeedbackManagementApplication".
+6. Open "http://localhost:8080".
 
-## Run
-Open this folder in IntelliJ as a Maven project. Wait for Maven dependencies to download, then run `FeedbackManagementApplication`.
+Project Purpose
 
-Open http://localhost:8080
+This project was developed as a college project to demonstrate web application development, database integration, role-based modules, and feedback analytics.
 
-## Important classroom-project note
-This is an initial learning starter, not a secure production login system. The login page currently uses a role selector for demonstration. Before real use, implement proper account registration, password hashing, authorization, CSRF protection, and validation. Do not deploy this starter publicly with real student data before adding those protections.
+---
+
+Developed for IFET College of Engineering.
