@@ -78,6 +78,10 @@ Run Locally
 5. Run "FeedbackManagementApplication".
 6. Open "http://localhost:8080".
 
+## Live Demo
+
+https://ifet-feedback-management-system.onrender.com   
+
 Project Purpose
 
 This project was developed as a college project to demonstrate web application development, database integration, role-based modules, and feedback analytics.
